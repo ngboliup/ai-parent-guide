@@ -9,5 +9,6 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;box-shad
 nav a{flex:1;text-align:center;padding:12px 2px;color:#173b3a;text-decoration:none;font-weight:700;font-size:14px}
 nav a.active{color:#ff5a3c}label{display:block;padding:10px;font-size:18px}input[type=checkbox]{width:24px;height:24px;vertical-align:middle}
 .mountain{width:min(320px,90%);height:auto;display:block;margin:auto}
+.logo{width:min(560px,100%);height:auto;display:block;margin:auto;border-radius:16px;background:#fff}
 table{width:100%;border-collapse:collapse}td,th{border:1px solid #ddd;padding:12px}footer{text-align:center;padding:24px;color:#567}
 #timer{font-size:44px;font-weight:900;text-align:center}
