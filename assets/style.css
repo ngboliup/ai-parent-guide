@@ -8,7 +8,7 @@ h1{font-size:38px;margin:14px 0 4px}h2{font-size:28px;margin:6px 0 12px}main{max
 .btn.alt{background:#0e9a8b}.btn:active{transform:scale(.98)}
 .quote{font-size:26px;font-weight:800;color:#0e7a6e;line-height:1.6}
 nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;box-shadow:0 -4px 16px #0002;z-index:9}
-nav a{flex:1;text-align:center;padding:16px 2px;color:#173b3a;text-decoration:none;font-weight:800;font-size:17px}
+nav a{flex:1;text-align:center;padding:18px 2px;color:#173b3a;text-decoration:none;font-weight:800;font-size:20px}
 nav a.active{color:#ff5a3c}label{display:block;padding:14px 8px;font-size:22px}
 input[type=checkbox]{width:30px;height:30px;vertical-align:middle}
 .logo{width:min(560px,100%);height:auto;display:block;margin:auto;border-radius:16px;background:#fff}
