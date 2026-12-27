@@ -6,5 +6,6 @@ let sec=1200,intv;function tick(){let m=String(Math.floor(sec/60)).padStart(2,'0
 function startTimer(){clearInterval(intv);sec=1200;tick();intv=setInterval(tick,1000)}
 function quiz(btn,ok){btn.parentElement.querySelector('.ans').textContent=ok?'✅ 對！問怎麼想，不問答案。':'再想想：問「怎麼想」比較好。'}
 let secret=null,tries=0;
-function guessStart(){secret=1+Math.floor(Math.random()*10);tries=0;document.getElementById('guessOut').textContent='想好了，1～10，猜吧！'}
-function guessTry(){var o=document.getElementById('guessOut');if(secret===null){o.textContent='先按開始';return}var g=prompt('猜 1～10');if(g===null)return;g=parseInt(g,10);tries++;if(g===secret){o.textContent='🎉 猜中了！用了'+tries+'次';secret=null}else{o.textContent=g<secret?'太小，再大一點':'太大，再小一點'}}
+function guessStart(){secret=1+Math.floor(Math.random()*10);tries=0;document.getElementById('guessOut').textContent='想好了，1～10，猜吧！';var i=document.getElementById('guessIn');i.value='';i.focus()}
+function guessTry(){var o=document.getElementById('guessOut'),i=document.getElementById('guessIn');if(secret===null){o.textContent='先按開始新的一局';return}var g=parseInt(i.value,10);if(!(g>=1&&g<=10)){o.textContent='打 1～10 的數字喔';i.focus();return}tries++;if(g===secret){o.textContent='🎉 猜中了！用了'+tries+'次';secret=null}else{o.textContent=g<secret?'太小，再大一點':'太大，再小一點'}i.value='';i.focus()}
+var gi=document.getElementById('guessIn');if(gi)gi.addEventListener('keydown',function(e){if(e.key==='Enter')guessTry()});

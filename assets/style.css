@@ -15,4 +15,6 @@ input[type=checkbox]{width:30px;height:30px;vertical-align:middle}
 table{width:100%;border-collapse:collapse;font-size:20px}td,th{border:1px solid #ddd;padding:16px 12px}
 footer{text-align:center;padding:24px;color:#567;font-size:17px}
 #timer{font-size:56px;font-weight:900}#phase{font-size:21px}
-.row{display:flex;gap:12px}.row .btn{flex:1}
+.row{display:flex;gap:12px;align-items:stretch}.row .btn{flex:1}
+.guess-in{flex:1;min-width:0;font-size:32px;font-weight:900;text-align:center;color:#173b3a;background:#e6f7f5;border:3px solid #0e9a8b;border-radius:20px;margin:14px 0;padding:14px 8px;min-height:72px}
+.guess-in:focus{outline:3px solid #ff7a59;outline-offset:2px}
